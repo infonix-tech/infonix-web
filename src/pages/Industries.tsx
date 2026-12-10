@@ -6,9 +6,9 @@ import { useSEO } from '../hooks/useSEO';
 
 const Industries: React.FC = () => {
     useSEO({
-        title: 'Industries We Serve — Software, Web & Business Solutions',
+        title: 'Industries We Serve — Software & Web',
         description:
-            'Software, web and business solutions for trades, hospitality, health, retail, events and more across Liverpool, the North West and the UK. Websites, AI chatbots and automation tailored to your industry since 2018.',
+            'Websites, AI chatbots and automation for trades, hospitality, health, retail and events businesses across Liverpool, the North West and the UK.',
         path: '/industries',
         keywords: [
             'business solutions for trades',
