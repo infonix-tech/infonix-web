@@ -1,12 +1,12 @@
 import React from 'react';
-import { useSEO } from '../../hooks/useSEO';
+import { useSEO, blogPostingJsonLd } from '../../hooks/useSEO';
 import { BlogPostPage } from '../../components/common/BlogPostPage';
 
 const UkSoftwareCompanies: React.FC = () => {
     useSEO({
-        title: 'The Complete Guide to UK Software Companies in 2025',
+        title: 'UK Software Companies: 2026 Guide',
         description:
-            'Discover how to choose the right UK software company for your business. Compare options, understand costs, and see why local development teams deliver better results. Guide for business owners.',
+            'How to choose a UK software company: what to look for, typical costs, questions to ask and red flags to avoid. A practical guide for business owners.',
         path: '/blog/uk-software-companies-guide',
         keywords: [
             'UK software companies',
@@ -20,15 +20,13 @@ const UkSoftwareCompanies: React.FC = () => {
         ],
         articleDate: '2026-06-23',
         articleAuthor: 'Infonix Solutions',
-        jsonLd: {
-            '@context': 'https://schema.org',
-            '@type': 'BlogPosting',
-            headline: 'The Complete Guide to UK Software Companies in 2025',
+        jsonLd: blogPostingJsonLd({
+            headline: 'The Complete Guide to UK Software Companies in 2026',
             description:
                 'Discover how to choose the right UK software company for your business. Compare options, understand costs, and see why local development teams deliver better results.',
+            path: '/blog/uk-software-companies-guide',
             datePublished: '2026-06-23',
-            author: { '@type': 'Organization', name: 'Infonix Solutions' },
-        },
+        }),
     });
 
     const content = (
@@ -151,7 +149,7 @@ const UkSoftwareCompanies: React.FC = () => {
         </>
     );
 
-    return <BlogPostPage title="The Complete Guide to UK Software Companies in 2025" date="June 23, 2026" readTime="8-10 min" content={content} />;
+    return <BlogPostPage title="The Complete Guide to UK Software Companies in 2026" date="June 23, 2026" readTime="8-10 min" content={content} />;
 };
 
 export default UkSoftwareCompanies;
