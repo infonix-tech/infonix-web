@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { Monitor, MessageSquareMore, Zap, Wrench, Code, MapPin, ArrowRight, CheckCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
+import { RelatedArticles } from '../components/common/RelatedArticles';
 
 interface SubSectionGroup {
     title: string;
@@ -42,9 +43,9 @@ function BulletText({ text }: { text: string }) {
 
 const Services: React.FC = () => {
     useSEO({
-        title: 'Software, Web & Business Solutions — Services',
+        title: 'Software, Web & Automation Services',
         description:
-            'Software development, website design, AI chatbots, business automation and technical rescue projects for companies in Liverpool, the North West and across the UK. Competitive fixed prices since 2018.',
+            'Software development, web design, AI chatbots and business automation for UK businesses. Fixed prices and a UK-based team since 2018. Free quote.',
         path: '/services',
         keywords: [
             'software solutions UK',
@@ -432,6 +433,8 @@ const Services: React.FC = () => {
                     </motion.div>
                 </div>
             </section>
+
+            <RelatedArticles />
 
             {/* UK Coverage + Final CTA */}
             <section className="bg-background py-16 sm:py-20 px-4 sm:px-6 lg:px-8 border-t border-surface">

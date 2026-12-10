@@ -6,9 +6,9 @@ import { useSEO } from '../hooks/useSEO';
 
 const About: React.FC = () => {
     useSEO({
-        title: 'About Us — UK Software & Business Solutions Agency',
+        title: 'About Us — UK Software Agency, Chester',
         description:
-            'Infonix Solutions is a UK software and business solutions agency founded in 2018, based in Chester and serving Liverpool, the North West and beyond. A team of 20 helping businesses get found online, automate operations and grow.',
+            'UK software agency founded in Chester in 2018, serving Liverpool and the North West. A team of 20 building software, websites and automation.',
         path: '/about',
         keywords: [
             'software solutions agency UK',
